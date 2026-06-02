@@ -1,0 +1,25 @@
+{
+  "_comment": "Пример конфигурации MCP-серверов для данного проекта.",
+
+  "variant_1_chroma_community": {
+    "_description": "Используется в agent_demo.py и search_demo.py. Требует: pip install chroma-mcp",
+    "mcpServers": {
+      "knowledge_base": {
+        "command": "chroma-mcp",
+        "args": ["--client-type", "persistent", "--data-dir", "./chroma_db"],
+        "transport": "stdio"
+      }
+    }
+  },
+
+  "variant_2_custom_numpy": {
+    "_description": "Используется в homework_rag_mcp.ipynb. Кастомный MCP-сервер поверх numpy-индекса.",
+    "mcpServers": {
+      "knowledge_base": {
+        "command": "python",
+        "args": ["mcp_faiss_server.py", "./vector_db"],
+        "transport": "stdio"
+      }
+    }
+  }
+}

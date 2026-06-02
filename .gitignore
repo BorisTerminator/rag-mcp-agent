@@ -1,0 +1,40 @@
+# Секреты
+.env
+
+# Локальные базы данных (создаются при ingest.py)
+chroma_db/
+faiss_db/
+vector_db/
+
+# Сгенерированные артефакты
+index_stats.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python окружения
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Прочее
+1.0.0
