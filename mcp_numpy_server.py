@@ -4,7 +4,7 @@
 Использует чистый numpy вместо faiss — нет OpenMP/AVX конфликтов на Windows.
 
 Запуск:
-    python mcp_faiss_server.py [путь_к_индексу]
+    python mcp_numpy_server.py [путь_к_индексу]
 
 Инструмент: search_documents(query_embedding, n_results)
 """

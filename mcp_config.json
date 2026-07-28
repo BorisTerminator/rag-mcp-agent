@@ -1,8 +1,8 @@
 {
-  "_comment": "Пример конфигурации MCP-серверов для данного проекта.",
+  "_comment": "Example MCP server configurations for this project. Two interchangeable retrieval backends.",
 
   "variant_1_chroma_community": {
-    "_description": "Используется в agent_demo.py и search_demo.py. Требует: pip install chroma-mcp",
+    "_description": "Used by agent_demo.py and search_demo.py. Requires: pip install chroma-mcp",
     "mcpServers": {
       "knowledge_base": {
         "command": "chroma-mcp",
@@ -13,11 +13,11 @@
   },
 
   "variant_2_custom_numpy": {
-    "_description": "Используется в homework_rag_mcp.ipynb. Кастомный MCP-сервер поверх numpy-индекса.",
+    "_description": "Used by rag_mcp_walkthrough.ipynb. Custom MCP server over a numpy index, for environments where the ChromaDB native dependencies do not build.",
     "mcpServers": {
       "knowledge_base": {
         "command": "python",
-        "args": ["mcp_faiss_server.py", "./vector_db"],
+        "args": ["mcp_numpy_server.py", "./vector_db"],
         "transport": "stdio"
       }
     }
